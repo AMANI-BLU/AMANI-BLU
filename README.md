@@ -7,7 +7,7 @@
 
 ## 🌟 **About Me**
 
-- 🎓 Fresh Graduate in **Information Systems** from Haramaya University.  
+- 🎓 **Information Systems** Graduate from Haramaya University.  
 - 💻 Passionate about **Full-Stack Development** and building impactful **mobile applications**.  
 - 🎵 Exploring **music production** as a creative outlet.  
 - 🌍 Open to collaborations and learning opportunities.  
