@@ -1,63 +1,69 @@
-<div align="center">  
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=F77B00&center=true&width=800&lines=Hi+there!+I'm+Amanuel+Solomon+👋;Full-Stack+Developer+%7C+Tech+Enthusiast;Frontend%2C+Backend%2C+and+Mobile+App+Specialist" alt="Typing Animation" />  
-</div>  
+<div align="center">
 
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&width=800&lines=Full-Stack+Engineer;Mobile+App+Specialist;AI+Implementation+Enthusiast" alt="Typing Animation" />
 
----
-
-## 🌟 **About Me**
-
-- 🎓 **Information Systems** Graduate from Haramaya University.  
-- 💻 Passionate about **Full-Stack Development** and building impactful **mobile applications**.  
-- 🎵 Exploring **music production** as a creative outlet.  
-- 🌍 Open to collaborations and learning opportunities.  
+  <p>
+    <img src="https://img.shields.io/badge/Focus-Flutter%20%26%20Django-blue?style=for-the-badge&logo=flutter" />
+    <img src="https://img.shields.io/badge/Status-Building%20SaaS-success?style=for-the-badge" />
+  </p>
+</div>
 
 ---
 
-## 🚀 **Skills & Tools**
+### 🌑 **The Workspace**
 
-<div align="center">  
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />  
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />  
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />  
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />  
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />  
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />  
-  <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native" />  
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />  
-</div>  
+I bridge the gap between complex backend logic and fluid user interfaces. Currently, I'm focusing on **cross-platform mobile ecosystems** and **AI-integrated applications**.
+
+* 🔭 **Working on:** Scalable rental platforms and AI virtual assistants.
+* 🌱 **Learning:** Advanced 3D UI integration and Cloud Architecture.
+* 🎬 **Content:** Creating tech tutorials for the next generation of developers.
 
 ---
 
-## 📊 **GitHub Stats**
+### 💻 **Tech Stack Blueprint**
 
-<div align="center">  
-  <img src="https://github-readme-stats.vercel.app/api?username=AMANI-BLU&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" />  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AMANI-BLU&theme=radical" alt="GitHub Streak" />  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AMANI-BLU&layout=compact&theme=radical" alt="Top Languages" />  
-</div>  
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,nodejs,py,django,postgres,firebase,docker,github,figma" />
+</div>
 
 ---
 
-## 🎨 **Dynamic Activities**
+### 📈 **Developer Insights**
 
-<div align="center">  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AMANI-BLU&theme=react-dark&hide_border=true&area=true" alt="GitHub Activity Graph" />  
-</div>  
- 
+<div align="center">
+  <table border="0">
+    <tr>
+      <td width="50%">
+        <img src="https://github-readme-stats.vercel.app/api?username=AMANI-BLU&show_icons=true&theme=transparent&title_color=7AA2F7&icon_color=7AA2F7&text_color=cfc9c2&hide_border=true" width="100%" />
+      </td>
+      <td width="50%">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AMANI-BLU&layout=compact&theme=transparent&title_color=7AA2F7&text_color=cfc9c2&hide_border=true" width="100%" />
+      </td>
+    </tr>
+  </table>
+
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AMANI-BLU&theme=tokyonight" width="100%" />
+</div>
 
 ---
 
-## 🌍 **Let's Connect!**
+### 🔗 **Digital Footprint**
 
-<div align="center">  
-  <a href="https://t.me/AMANI-BLU" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>  
-  <a href="https://www.youtube.com/channel/UCXXXXX" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>  
-  <a href="https://amani-blu.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF7B00?style=for-the-badge&logo=dev.to&logoColor=white" alt="Portfolio" /></a>  
-</div>  
+<div align="center">
+  <a href="https://t.me/AMANI-BLU">
+    <img src="https://img.shields.io/badge/Direct_Message-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://amani-blu.dev">
+    <img src="https://img.shields.io/badge/Personal_Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://youtube.com/@YourChannel">
+    <img src="https://img.shields.io/badge/Tech_Tutorials-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+</div>
 
----
+<br />
 
-<div align="center">  
-  <img src="https://komarev.com/ghpvc/?username=AMANI-BLU&style=for-the-badge" alt="Profile Views" />  
-</div>  
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Quote" />
+</div>
